@@ -1,1 +1,58 @@
-aW1wb3J0IHsgYXBwLCBCcm93c2VyV2luZG93LCBpcGNNYWluLCBuZXQgfSBmcm9tICdlbGVjdHJvbicKaW1wb3J0IHsgam9pbiB9IGZyb20gJ3BhdGgnCgpjb25zdCBCSUxJX0hFQURFUlMgPSB7CiAgJ1VzZXItQWdlbnQnOiAnTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEzMS4wLjAuMCBTYWZhcmkvNTM3LjM2JywKICBSZWZlcmVyOiAnaHR0cHM6Ly93d3cuYmlsaWJpbGkuY29tJywKICBPcmlnaW46ICdodHRwczovL3d3dy5iaWxpYmlsaS5jb20nCn0KCi8vIEJpbGliaWxpIHdlYiBBUElzIHJlamVjdCBicm93c2VyIGZldGNoIGZyb20gZmlsZTovLyBvcmlnaW4gYW5kIG5lZWQKLy8gUmVmZXJlcjsgcm91dGUgYWxsIEFQSSBjYWxscyB0aHJvdWdoIG1haW4tcHJvY2VzcyBuZXQuZmV0Y2ggc28gdGhlCi8vIHJlbmRlcmVyIG5ldmVyIHRvdWNoZXMgY3JlZGVudGlhbHMgb3IgaGVhZGVycyBkaXJlY3RseS4KaXBjTWFpbi5oYW5kbGUoJ2JpbGktZmV0Y2gnLCBhc3luYyAoX2UsIHVybCkgPT4gewogIHRyeSB7CiAgICBjb25zdCByZXMgPSBhd2FpdCBuZXQuZmV0Y2godXJsLCB7IGhlYWRlcnM6IEJJTElfSEVBREVSUyB9KQogICAgY29uc3QgdGV4dCA9IGF3YWl0IHJlcy50ZXh0KCkKICAgIHJldHVybiB7IG9rOiByZXMub2ssIHN0YXR1czogcmVzLnN0YXR1cywgdGV4dCB9CiAgfSBjYXRjaCAoZXJyKSB7CiAgICByZXR1cm4geyBvazogZmFsc2UsIHN0YXR1czogMCwgdGV4dDogJycsIGVycm9yOiBTdHJpbmcoZXJyKSB9CiAgfQp9KQoKLy8gRGFubWFrdSBzZWdtZW50IGVuZHBvaW50IHJldHVybnMgcHJvdG9idWY7IGZldGNoIGFzIGJhc2U2NCBmb3IgdGhlIHJlbmRlcmVyLgppcGNNYWluLmhhbmRsZSgnYmlsaS1mZXRjaC1iaW5hcnknLCBhc3luYyAoX2UsIHVybCkgPT4gewogIHRyeSB7CiAgICBjb25zdCByZXMgPSBhd2FpdCBuZXQuZmV0Y2godXJsLCB7IGhlYWRlcnM6IEJJTElfSEVBREVSUyB9KQogICAgY29uc3QgYnVmID0gQnVmZmVyLmZyb20oYXdhaXQgcmVzLmFycmF5QnVmZmVyKCkpCiAgICByZXR1cm4geyBvazogcmVzLm9rLCBzdGF0dXM6IHJlcy5zdGF0dXMsIGJhc2U2NDogYnVmLnRvU3RyaW5nKCdiYXNlNjQnKSB9CiAgfSBjYXRjaCAoZXJyKSB7CiAgICByZXR1cm4geyBvazogZmFsc2UsIHN0YXR1czogMCwgYmFzZTY0OiAnJywgZXJyb3I6IFN0cmluZyhlcnIpIH0KICB9Cn0pCgpmdW5jdGlvbiBjcmVhdGVXaW5kb3coKSB7CiAgY29uc3Qgd2luID0gbmV3IEJyb3dzZXJXaW5kb3coewogICAgd2lkdGg6IDEyODAsCiAgICBoZWlnaHQ6IDgyMCwKICAgIG1pbldpZHRoOiA5NjAsCiAgICBtaW5IZWlnaHQ6IDYwMCwKICAgIHRpdGxlOiAn5ZOU5ZOp6L2755yLJywKICAgIGJhY2tncm91bmRDb2xvcjogJyNmNWY3ZmEnLAogICAgd2ViUHJlZmVyZW5jZXM6IHsKICAgICAgcHJlbG9hZDogam9pbihfX2Rpcm5hbWUsICcuLi9wcmVsb2FkL2luZGV4LmpzJyksCiAgICAgIGNvbnRleHRJc29sYXRpb246IHRydWUsCiAgICAgIG5vZGVJbnRlZ3JhdGlvbjogZmFsc2UsCiAgICAgIHNhbmRib3g6IGZhbHNlCiAgICB9CiAgfSkKICBpZiAocHJvY2Vzcy5lbnZbJ0VMRUNUUk9OX1JFTkRFUkVSX1VSTCddKSB3aW4ubG9hZFVSTChwcm9jZXNzLmVudlsnRUxFQ1RST05fUkVOREVSRVJfVVJMJ10pCiAgZWxzZSB3aW4ubG9hZEZpbGUoam9pbihfX2Rpcm5hbWUsICcuLi9yZW5kZXJlci9pbmRleC5odG1sJykpCiAgcmV0dXJuIHdpbgp9CgphcHAud2hlblJlYWR5KCkudGhlbigoKSA9PiB7CiAgY3JlYXRlV2luZG93KCkKICBhcHAub24oJ2FjdGl2YXRlJywgKCkgPT4geyBpZiAoQnJvd3NlcldpbmRvdy5nZXRBbGxXaW5kb3dzKCkubGVuZ3RoID09PSAwKSBjcmVhdGVXaW5kb3coKSB9KQp9KQphcHAub24oJ3dpbmRvdy1hbGwtY2xvc2VkJywgKCkgPT4geyBpZiAocHJvY2Vzcy5wbGF0Zm9ybSAhPT0gJ2RhcndpbicpIGFwcC5xdWl0KCkgfSkK
+import { app, BrowserWindow, ipcMain, net } from 'electron'
+import { join } from 'path'
+
+const BILI_HEADERS = {
+  'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+  Referer: 'https://www.bilibili.com',
+  Origin: 'https://www.bilibili.com'
+}
+
+// Bilibili web APIs reject browser fetch from file:// origin and need
+// Referer; route all API calls through main-process net.fetch so the
+// renderer never touches credentials or headers directly.
+ipcMain.handle('bili-fetch', async (_e, url) => {
+  try {
+    const res = await net.fetch(url, { headers: BILI_HEADERS })
+    const text = await res.text()
+    return { ok: res.ok, status: res.status, text }
+  } catch (err) {
+    return { ok: false, status: 0, text: '', error: String(err) }
+  }
+})
+
+// Danmaku segment endpoint returns protobuf; fetch as base64 for the renderer.
+ipcMain.handle('bili-fetch-binary', async (_e, url) => {
+  try {
+    const res = await net.fetch(url, { headers: BILI_HEADERS })
+    const buf = Buffer.from(await res.arrayBuffer())
+    return { ok: res.ok, status: res.status, base64: buf.toString('base64') }
+  } catch (err) {
+    return { ok: false, status: 0, base64: '', error: String(err) }
+  }
+})
+
+function createWindow() {
+  const win = new BrowserWindow({
+    width: 1280,
+    height: 820,
+    minWidth: 960,
+    minHeight: 600,
+    title: '哔哩轻看',
+    backgroundColor: '#f5f7fa',
+    webPreferences: {
+      preload: join(__dirname, '../preload/index.js'),
+      contextIsolation: true,
+      nodeIntegration: false,
+      sandbox: false
+    }
+  })
+  if (process.env['ELECTRON_RENDERER_URL']) win.loadURL(process.env['ELECTRON_RENDERER_URL'])
+  else win.loadFile(join(__dirname, '../renderer/index.html'))
+  return win
+}
+
+app.whenReady().then(() => {
+  createWindow()
+  app.on('activate', () => { if (BrowserWindow.getAllWindows().length === 0) createWindow() })
+})
+app.on('window-all-closed', () => { if (process.platform !== 'darwin') app.quit() })
