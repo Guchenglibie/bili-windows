@@ -11,6 +11,9 @@
     "build:win:dir": "npm run build && electron-builder --win --x64 --dir"
   },
   "build": {
+    "directories": {
+      "output": "release"
+    },
     "appId": "top.yeyuxiao.bililite",
     "productName": "哔哩轻看",
     "win": {
