@@ -1,1 +1,116 @@
-aW1wb3J0IHsgdXNlQ2FsbGJhY2ssIHVzZUVmZmVjdCwgdXNlUmVmLCB1c2VTdGF0ZSB9IGZyb20gJ3JlYWN0JwppbXBvcnQgeyBhcGksIGZtdCB9IGZyb20gJy4vYXBpJwppbXBvcnQgUGxheWVyIGZyb20gJy4vY29tcG9uZW50cy9QbGF5ZXInCmltcG9ydCAnLi9zdHlsZXMuY3NzJwoKY29uc3QgQ2FyZCA9ICh7IHYsIG9uT3BlbiB9KSA9PiAoCiAgPGFydGljbGUgY2xhc3NOYW1lPSJjYXJkIiBvbkNsaWNrPXsoKSA9PiBvbk9wZW4odi5idmlkKX0+CiAgICA8ZGl2IGNsYXNzTmFtZT0iY292ZXIiPjxpbWcgbG9hZGluZz0ibGF6eSIgc3JjPXt2LnBpYz8ucmVwbGFjZSgnaHR0cDonLCAnaHR0cHM6Jyl9IGFsdD17di50aXRsZX0gLz4KICAgICAgPHNwYW4gY2xhc3NOYW1lPSJkdXIiPnt2LmR1cmF0aW9uID8gTWF0aC5mbG9vcih2LmR1cmF0aW9uIC8gNjApICsgJzonICsgU3RyaW5nKHYuZHVyYXRpb24gJSA2MCkucGFkU3RhcnQoMiwgJzAnKSA6ICcnfTwvc3Bhbj48L2Rpdj4KICAgIDxoMyBjbGFzc05hbWU9InRpdGxlIj57di50aXRsZX08L2gzPgogICAgPGRpdiBjbGFzc05hbWU9Im1ldGEiPjxzcGFuPvCfkaQge3Yub3duZXI/Lm5hbWV9PC9zcGFuPjxzcGFuPuKWtiB7Zm10KHYuc3RhdD8udmlldyl9IMK3IPCfkqwge2ZtdCh2LnN0YXQ/LmRhbm1ha3UpfTwvc3Bhbj48L2Rpdj4KICA8L2FydGljbGU+CikKY29uc3QgU2tlbGV0b24gPSAoKSA9PiA8ZGl2IGNsYXNzTmFtZT0iY2FyZCBzayI+PGRpdiBjbGFzc05hbWU9ImNvdmVyIHNrLWJveCIgLz48ZGl2IGNsYXNzTmFtZT0ic2stbGluZSIgLz48ZGl2IGNsYXNzTmFtZT0ic2stbGluZSBzaG9ydCIgLz48L2Rpdj4KCmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIEFwcCgpIHsKICBjb25zdCBbcGFnZSwgc2V0UGFnZV0gPSB1c2VTdGF0ZSgnaG9tZScpIC8vIGhvbWUgfCBob3QgfCBzZWFyY2ggfCBkZXRhaWwgfCBtaW5lCiAgY29uc3QgW3ZpZGVvcywgc2V0VmlkZW9zXSA9IHVzZVN0YXRlKFtdKQogIGNvbnN0IFtwbiwgc2V0UG5dID0gdXNlU3RhdGUoMSkKICBjb25zdCBbbG9hZGluZywgc2V0TG9hZGluZ10gPSB1c2VTdGF0ZShmYWxzZSkKICBjb25zdCBbaGFzTW9yZSwgc2V0SGFzTW9yZV0gPSB1c2VTdGF0ZSh0cnVlKQogIGNvbnN0IFtrdywgc2V0S3ddID0gdXNlU3RhdGUoJycpCiAgY29uc3QgW3N1Z2dlc3RzLCBzZXRTdWdnZXN0c10gPSB1c2VTdGF0ZShbXSkKICBjb25zdCBbZGV0YWlsLCBzZXREZXRhaWxdID0gdXNlU3RhdGUobnVsbCkKICBjb25zdCBbZGFyaywgc2V0RGFya10gPSB1c2VTdGF0ZShmYWxzZSkKICBjb25zdCBzZW50aW5lbCA9IHVzZVJlZihudWxsKQoKICBjb25zdCBsb2FkUGFnZSA9IHVzZUNhbGxiYWNrKGFzeW5jIChwLCByZXNldCA9IGZhbHNlKSA9PiB7CiAgICBpZiAobG9hZGluZykgcmV0dXJuCiAgICBzZXRMb2FkaW5nKHRydWUpCiAgICB0cnkgewogICAgICBjb25zdCByZXMgPSBhd2FpdCBhcGkucG9wdWxhcihwLCAyMCkKICAgICAgY29uc3QgbGlzdCA9IHJlcy5kYXRhPy5saXN0IHx8IFtdCiAgICAgIHNldFZpZGVvcygocHJldikgPT4gcmVzZXQgPyBsaXN0IDogWy4uLnByZXYsIC4uLmxpc3RdKQogICAgICBzZXRIYXNNb3JlKGxpc3QubGVuZ3RoID4gMCkKICAgICAgc2V0UG4ocCkKICAgIH0gY2F0Y2ggeyBzZXRIYXNNb3JlKGZhbHNlKSB9IGZpbmFsbHkgeyBzZXRMb2FkaW5nKGZhbHNlKSB9CiAgfSwgW2xvYWRpbmddKQoKICB1c2VFZmZlY3QoKCkgPT4geyBsb2FkUGFnZSgxLCB0cnVlKSB9LCBbXSkKICB1c2VFZmZlY3QoKCkgPT4gewogICAgY29uc3QgZWwgPSBzZW50aW5lbC5jdXJyZW50CiAgICBpZiAoIWVsIHx8IHBhZ2UgIT09ICdob21lJykgcmV0dXJuCiAgICBjb25zdCBvYiA9IG5ldyBJbnRlcnNlY3Rpb25PYnNlcnZlcigoZXMpID0+IHsgaWYgKGVzWzBdLmlzSW50ZXJzZWN0aW5nICYmIGhhc01vcmUgJiYgIWxvYWRpbmcpIGxvYWRQYWdlKHBuICsgMSkgfSwgeyByb290TWFyZ2luOiAnNjAwcHgnIH0pCiAgICBvYi5vYnNlcnZlKGVsKQogICAgcmV0dXJuICgpID0+IG9iLmRpc2Nvbm5lY3QoKQogIH0sIFtwYWdlLCBoYXNNb3JlLCBsb2FkaW5nLCBwbiwgbG9hZFBhZ2VdKQoKICBjb25zdCBvblN1Z2dlc3QgPSBhc3luYyAodikgPT4gewogICAgc2V0S3codikKICAgIGlmICghdi50cmltKCkpIHsgc2V0U3VnZ2VzdHMoW10pOyByZXR1cm4gfQogICAgdHJ5IHsgY29uc3QgciA9IGF3YWl0IGFwaS5zdWdnZXN0KHYpOyBzZXRTdWdnZXN0cygoci5yZXN1bHQ/LnRhZyB8fCBbXSkubWFwKCh4KSA9PiB4LnZhbHVlKSkgfSBjYXRjaCB7IHNldFN1Z2dlc3RzKFtdKSB9CiAgfQogIGNvbnN0IGRvU2VhcmNoID0gYXN5bmMgKHdvcmQsIHAgPSAxKSA9PiB7CiAgICBjb25zdCBxID0gKHdvcmQgPz8ga3cpLnRyaW0oKQogICAgaWYgKCFxKSByZXR1cm4KICAgIHNldFN1Z2dlc3RzKFtdKTsgc2V0UGFnZSgnc2VhcmNoJyk7IHNldExvYWRpbmcodHJ1ZSkKICAgIHRyeSB7CiAgICAgIGNvbnN0IHIgPSBhd2FpdCBhcGkuc2VhcmNoKHEsIHAsIDIwKQogICAgICBjb25zdCBzZWNzID0gKGQpID0+IHsgY29uc3QgYSA9IFN0cmluZyhkIHx8ICcwJykuc3BsaXQoJzonKS5tYXAoTnVtYmVyKTsgcmV0dXJuIGEubGVuZ3RoID09PSAyID8gYVswXSAqIDYwICsgYVsxXSA6IGFbMF0gfQogICAgICBjb25zdCB2aWRlb3MgPSAoci5kYXRhPy5yZXN1bHQgfHwgW10pLmZpbmQoKHgpID0+IHgucmVzdWx0X3R5cGUgPT09ICd2aWRlbycpPy5kYXRhIHx8IFtdCiAgICAgIHNldFZpZGVvcyh2aWRlb3MubWFwKCh4KSA9PiAoeyBidmlkOiB4LmJ2aWQsIHRpdGxlOiB4LnRpdGxlPy5yZXBsYWNlKC88W14+XSs+L2csICcnKSwgcGljOiAnaHR0cHM6JyArIHgucGljLCBvd25lcjogeyBuYW1lOiB4LmF1dGhvciB9LCBzdGF0OiB7IHZpZXc6IHgucGxheSwgZGFubWFrdTogeC5kYW5tYWt1IH0sIGR1cmF0aW9uOiBzZWNzKHguZHVyYXRpb24pIH0pKSkKICAgIH0gY2F0Y2ggeyBzZXRWaWRlb3MoW10pIH0gZmluYWxseSB7IHNldExvYWRpbmcoZmFsc2UpIH0KICB9CiAgY29uc3Qgb3BlbkRldGFpbCA9IGFzeW5jIChidmlkKSA9PiB7CiAgICBzZXRQYWdlKCdkZXRhaWwnKTsgc2V0TG9hZGluZyh0cnVlKQogICAgdHJ5IHsgY29uc3QgciA9IGF3YWl0IGFwaS52aWV3KGJ2aWQpOyBpZiAoci5jb2RlID09PSAwKSBzZXREZXRhaWwoci5kYXRhKSB9IGZpbmFsbHkgeyBzZXRMb2FkaW5nKGZhbHNlKSB9CiAgfQoKICByZXR1cm4gKAogICAgPGRpdiBjbGFzc05hbWU9e2RhcmsgPyAnYXBwIGRhcmsnIDogJ2FwcCd9PgogICAgICA8YXNpZGUgY2xhc3NOYW1lPSJzaWRlYmFyIj4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibG9nbyI+8J+TuiDlk5Tlk6k8c3Bhbj7ovbvnnIs8L3NwYW4+PC9kaXY+CiAgICAgICAgPG5hdj4KICAgICAgICAgIHtbWydob21lJywgJ/Cfj6Ag6aaW6aG1J10sIFsnaG90JywgJ/CflKUg54Ot6ZeoJ10sIFsnc2VhcmNoJywgJ/CflI0g5pCc57SiJ10sIFsnbWluZScsICfwn5GkIOaIkeeahCddXS5tYXAoKFtrLCBsYWJlbF0pID0+ICgKICAgICAgICAgICAgPGJ1dHRvbiBrZXk9e2t9IGNsYXNzTmFtZT17cGFnZSA9PT0gayA/ICdhY3RpdmUnIDogJyd9IG9uQ2xpY2s9eygpID0+IHsgc2V0UGFnZShrKTsgaWYgKGsgPT09ICdob21lJykgbG9hZFBhZ2UoMSwgdHJ1ZSk7IGlmIChrID09PSAnaG90JykgbG9hZFBhZ2UoMSwgdHJ1ZSkgfX0+e2xhYmVsfTwvYnV0dG9uPgogICAgICAgICAgKSl9CiAgICAgICAgPC9uYXY+CiAgICAgICAgPGJ1dHRvbiBjbGFzc05hbWU9InRoZW1lLWJ0biIgb25DbGljaz17KCkgPT4gc2V0RGFyayghZGFyayl9PntkYXJrID8gJ+KYgO+4jyDmtYXoibInIDogJ/CfjJkg5rex6ImyJ308L2J1dHRvbj4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ic2lkZS1ub3RlIj7ml6DpnIDnmbvlvZXljbPlj6/mtY/op4g8YnIgLz7mlbDmja7mnaXoh6ogQmlsaWJpbGkg5YWs5byA5o6l5Y+jPC9kaXY+CiAgICAgIDwvYXNpZGU+CiAgICAgIDxtYWluIGNsYXNzTmFtZT0ibWFpbiI+CiAgICAgICAgPGhlYWRlciBjbGFzc05hbWU9InRvcGJhciI+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ic2VhcmNoLWJveCI+CiAgICAgICAgICAgIDxpbnB1dCB2YWx1ZT17a3d9IHBsYWNlaG9sZGVyPSLmkJzntKLop4bpopHjgIFVUOS4u+KApiIgb25DaGFuZ2U9eyhlKSA9PiBvblN1Z2dlc3QoZS50YXJnZXQudmFsdWUpfSBvbktleURvd249eyhlKSA9PiBlLmtleSA9PT0gJ0VudGVyJyAmJiBkb1NlYXJjaCgpfSAvPgogICAgICAgICAgICA8YnV0dG9uIG9uQ2xpY2s9eygpID0+IGRvU2VhcmNoKCl9PuaQnOe0ojwvYnV0dG9uPgogICAgICAgICAgICB7c3VnZ2VzdHMubGVuZ3RoID4gMCAmJiA8dWwgY2xhc3NOYW1lPSJzdWdnZXN0Ij57c3VnZ2VzdHMubWFwKChzKSA9PiA8bGkga2V5PXtzfSBvbkNsaWNrPXsoKSA9PiB7IHNldEt3KHMpOyBkb1NlYXJjaChzKSB9fT57c308L2xpPil9PC91bD59CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2hlYWRlcj4KCiAgICAgICAgeyhwYWdlID09PSAnaG9tZScgfHwgcGFnZSA9PT0gJ2hvdCcpICYmIDw+CiAgICAgICAgICA8aDIgY2xhc3NOYW1lPSJzZWN0aW9uLXRpdGxlIj57cGFnZSA9PT0gJ2hvdCcgPyAn8J+UpSDng63pl6jop4bpopEnIDogJ+aOqOiNkOinhumikSd9PC9oMj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJncmlkIj57dmlkZW9zLm1hcCgodikgPT4gPENhcmQga2V5PXt2LmJ2aWQgKyB2LnRpdGxlfSB2PXt2fSBvbk9wZW49e29wZW5EZXRhaWx9IC8+KX0KICAgICAgICAgICAge2xvYWRpbmcgJiYgQXJyYXkuZnJvbSh7IGxlbmd0aDogOCB9KS5tYXAoKF8sIGkpID0+IDxTa2VsZXRvbiBrZXk9e2l9IC8+KX08L2Rpdj4KICAgICAgICAgIDxkaXYgcmVmPXtzZW50aW5lbH0gY2xhc3NOYW1lPSJzZW50aW5lbCI+eyFoYXNNb3JlID8gJ+KAlCDmsqHmnInmm7TlpJrkuoYg4oCUJyA6IGxvYWRpbmcgPyAn5Yqg6L295Lit4oCmJyA6ICcnfTwvZGl2PgogICAgICAgIDwvPn0KCiAgICAgICAge3BhZ2UgPT09ICdzZWFyY2gnICYmIDw+CiAgICAgICAgICA8aDIgY2xhc3NOYW1lPSJzZWN0aW9uLXRpdGxlIj7mkJzntKIg4oCce2t3feKAnTwvaDI+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZ3JpZCI+e3ZpZGVvcy5tYXAoKHYpID0+IDxDYXJkIGtleT17di5idmlkfSB2PXt2fSBvbk9wZW49e29wZW5EZXRhaWx9IC8+KX08L2Rpdj4KICAgICAgICAgIHshbG9hZGluZyAmJiB2aWRlb3MubGVuZ3RoID09PSAwICYmIDxwIGNsYXNzTmFtZT0iZW1wdHkiPuayoeacieaJvuWIsOebuOWFs+inhumikTwvcD59CiAgICAgICAgPC8+fQoKICAgICAgICB7cGFnZSA9PT0gJ2RldGFpbCcgJiYgZGV0YWlsICYmIDw+CiAgICAgICAgICA8YnV0dG9uIGNsYXNzTmFtZT0iYmFjayIgb25DbGljaz17KCkgPT4gc2V0UGFnZSgnaG9tZScpfT7ihpAg6L+U5ZuePC9idXR0b24+CiAgICAgICAgICA8UGxheWVyIGJ2aWQ9e2RldGFpbC5idmlkfSBjaWQ9e2RldGFpbC5jaWR9IGR1cmF0aW9uPXtkZXRhaWwuZHVyYXRpb259IC8+CiAgICAgICAgICA8aDIgY2xhc3NOYW1lPSJ2LXRpdGxlIj57ZGV0YWlsLnRpdGxlfTwvaDI+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0idi1tZXRhIj48c3Bhbj7wn5GkIHtkZXRhaWwub3duZXI/Lm5hbWV9PC9zcGFuPjxzcGFuPuKWtiB7Zm10KGRldGFpbC5zdGF0Py52aWV3KX08L3NwYW4+PHNwYW4+8J+SrCB7Zm10KGRldGFpbC5zdGF0Py5kYW5tYWt1KX08L3NwYW4+PHNwYW4+8J+RjSB7Zm10KGRldGFpbC5zdGF0Py5saWtlKX08L3NwYW4+PHNwYW4+4q2QIHtmbXQoZGV0YWlsLnN0YXQ/LmZhdm9yaXRlKX08L3NwYW4+PC9kaXY+CiAgICAgICAgICA8cCBjbGFzc05hbWU9InYtZGVzYyI+e2RldGFpbC5kZXNjfTwvcD4KICAgICAgICA8Lz59CgogICAgICAgIHtwYWdlID09PSAnbWluZScgJiYgPGRpdiBjbGFzc05hbWU9Im1pbmUiPjxoMj7miJHnmoQ8L2gyPjxwPueZu+W9leWKn+iDveWwmuacquaOpeWFpe+8iOmcgOimgeaJq+eggeeZu+W9lSArIENvb2tpZSDmjIHkuYXljJbvvInjgII8YnIgLz7lvZPliY3kuLrmuLjlrqLmqKHlvI/vvJrlj6/ku6XmtY/op4jng63pl6jjgIHmkJzntKLlkoznnIvop4bpopHjgII8L3A+PC9kaXY+fQogICAgICA8L21haW4+CiAgICA8L2Rpdj4KICApCn0K
+import { useCallback, useEffect, useRef, useState } from 'react'
+import { api, fmt } from './api'
+import Player from './components/Player'
+import './styles.css'
+
+const Card = ({ v, onOpen }) => (
+  <article className="card" onClick={() => onOpen(v.bvid)}>
+    <div className="cover"><img loading="lazy" src={v.pic?.replace('http:', 'https:')} alt={v.title} />
+      <span className="dur">{v.duration ? Math.floor(v.duration / 60) + ':' + String(v.duration % 60).padStart(2, '0') : ''}</span></div>
+    <h3 className="title">{v.title}</h3>
+    <div className="meta"><span>👤 {v.owner?.name}</span><span>▶ {fmt(v.stat?.view)} · 💬 {fmt(v.stat?.danmaku)}</span></div>
+  </article>
+)
+const Skeleton = () => <div className="card sk"><div className="cover sk-box" /><div className="sk-line" /><div className="sk-line short" /></div>
+
+export default function App() {
+  const [page, setPage] = useState('home') // home | hot | search | detail | mine
+  const [videos, setVideos] = useState([])
+  const [pn, setPn] = useState(1)
+  const [loading, setLoading] = useState(false)
+  const [hasMore, setHasMore] = useState(true)
+  const [kw, setKw] = useState('')
+  const [suggests, setSuggests] = useState([])
+  const [detail, setDetail] = useState(null)
+  const [dark, setDark] = useState(false)
+  const sentinel = useRef(null)
+
+  const loadPage = useCallback(async (p, reset = false) => {
+    if (loading) return
+    setLoading(true)
+    try {
+      const res = await api.popular(p, 20)
+      const list = res.data?.list || []
+      setVideos((prev) => reset ? list : [...prev, ...list])
+      setHasMore(list.length > 0)
+      setPn(p)
+    } catch { setHasMore(false) } finally { setLoading(false) }
+  }, [loading])
+
+  useEffect(() => { loadPage(1, true) }, [])
+  useEffect(() => {
+    const el = sentinel.current
+    if (!el || page !== 'home') return
+    const ob = new IntersectionObserver((es) => { if (es[0].isIntersecting && hasMore && !loading) loadPage(pn + 1) }, { rootMargin: '600px' })
+    ob.observe(el)
+    return () => ob.disconnect()
+  }, [page, hasMore, loading, pn, loadPage])
+
+  const onSuggest = async (v) => {
+    setKw(v)
+    if (!v.trim()) { setSuggests([]); return }
+    try { const r = await api.suggest(v); setSuggests((r.result?.tag || []).map((x) => x.value)) } catch { setSuggests([]) }
+  }
+  const doSearch = async (word, p = 1) => {
+    const q = (word ?? kw).trim()
+    if (!q) return
+    setSuggests([]); setPage('search'); setLoading(true)
+    try {
+      const r = await api.search(q, p, 20)
+      const secs = (d) => { const a = String(d || '0').split(':').map(Number); return a.length === 2 ? a[0] * 60 + a[1] : a[0] }
+      const videos = (r.data?.result || []).find((x) => x.result_type === 'video')?.data || []
+      setVideos(videos.map((x) => ({ bvid: x.bvid, title: x.title?.replace(/<[^>]+>/g, ''), pic: 'https:' + x.pic, owner: { name: x.author }, stat: { view: x.play, danmaku: x.danmaku }, duration: secs(x.duration) })))
+    } catch { setVideos([]) } finally { setLoading(false) }
+  }
+  const openDetail = async (bvid) => {
+    setPage('detail'); setLoading(true)
+    try { const r = await api.view(bvid); if (r.code === 0) setDetail(r.data) } finally { setLoading(false) }
+  }
+
+  return (
+    <div className={dark ? 'app dark' : 'app'}>
+      <aside className="sidebar">
+        <div className="logo">📺 哔哩<span>轻看</span></div>
+        <nav>
+          {[['home', '🏠 首页'], ['hot', '🔥 热门'], ['search', '🔍 搜索'], ['mine', '👤 我的']].map(([k, label]) => (
+            <button key={k} className={page === k ? 'active' : ''} onClick={() => { setPage(k); if (k === 'home') loadPage(1, true); if (k === 'hot') loadPage(1, true) }}>{label}</button>
+          ))}
+        </nav>
+        <button className="theme-btn" onClick={() => setDark(!dark)}>{dark ? '☀️ 浅色' : '🌙 深色'}</button>
+        <div className="side-note">无需登录即可浏览<br />数据来自 Bilibili 公开接口</div>
+      </aside>
+      <main className="main">
+        <header className="topbar">
+          <div className="search-box">
+            <input value={kw} placeholder="搜索视频、UP主…" onChange={(e) => onSuggest(e.target.value)} onKeyDown={(e) => e.key === 'Enter' && doSearch()} />
+            <button onClick={() => doSearch()}>搜索</button>
+            {suggests.length > 0 && <ul className="suggest">{suggests.map((s) => <li key={s} onClick={() => { setKw(s); doSearch(s) }}>{s}</li>)}</ul>}
+          </div>
+        </header>
+
+        {(page === 'home' || page === 'hot') && <>
+          <h2 className="section-title">{page === 'hot' ? '🔥 热门视频' : '推荐视频'}</h2>
+          <div className="grid">{videos.map((v) => <Card key={v.bvid + v.title} v={v} onOpen={openDetail} />)}
+            {loading && Array.from({ length: 8 }).map((_, i) => <Skeleton key={i} />)}</div>
+          <div ref={sentinel} className="sentinel">{!hasMore ? '— 没有更多了 —' : loading ? '加载中…' : ''}</div>
+        </>}
+
+        {page === 'search' && <>
+          <h2 className="section-title">搜索 “{kw}”</h2>
+          <div className="grid">{videos.map((v) => <Card key={v.bvid} v={v} onOpen={openDetail} />)}</div>
+          {!loading && videos.length === 0 && <p className="empty">没有找到相关视频</p>}
+        </>}
+
+        {page === 'detail' && detail && <>
+          <button className="back" onClick={() => setPage('home')}>← 返回</button>
+          <Player bvid={detail.bvid} cid={detail.cid} duration={detail.duration} />
+          <h2 className="v-title">{detail.title}</h2>
+          <div className="v-meta"><span>👤 {detail.owner?.name}</span><span>▶ {fmt(detail.stat?.view)}</span><span>💬 {fmt(detail.stat?.danmaku)}</span><span>👍 {fmt(detail.stat?.like)}</span><span>⭐ {fmt(detail.stat?.favorite)}</span></div>
+          <p className="v-desc">{detail.desc}</p>
+        </>}
+
+        {page === 'mine' && <div className="mine"><h2>我的</h2><p>登录功能尚未接入（需要扫码登录 + Cookie 持久化）。<br />当前为游客模式：可以浏览热门、搜索和看视频。</p></div>}
+      </main>
+    </div>
+  )
+}
