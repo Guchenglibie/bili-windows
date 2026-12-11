@@ -1,5 +1,7 @@
 name: Build Windows
 on:
+permissions:
+  contents: write
   push:
     tags: ['v*']
   workflow_dispatch:
