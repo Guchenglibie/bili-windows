@@ -1,1 +1,49 @@
-ewogICJuYW1lIjogImJpbGktbGl0ZS13aW5kb3dzIiwKICAidmVyc2lvbiI6ICIwLjEuMCIsCiAgImRlc2NyaXB0aW9uIjogIuWTlOWTqei9u+eciyDigJQg6L276YeP5rWB55WF55qEIFdpbmRvd3Mg56uv5ZOU5ZOp5ZOU5ZOp5a6i5oi356uvIiwKICAibWFpbiI6ICJvdXQvbWFpbi9pbmRleC5qcyIsCiAgInNjcmlwdHMiOiB7CiAgICAiZGV2IjogImVsZWN0cm9uLXZpdGUgZGV2IiwKICAgICJidWlsZCI6ICJlbGVjdHJvbi12aXRlIGJ1aWxkIiwKICAgICJwcmV2aWV3IjogImVsZWN0cm9uLXZpdGUgcHJldmlldyIsCiAgICAiYnVpbGQ6d2luIjogIm5wbSBydW4gYnVpbGQgJiYgZWxlY3Ryb24tYnVpbGRlciAtLXdpbiAtLXg2NCIsCiAgICAiYnVpbGQ6d2luOmRpciI6ICJucG0gcnVuIGJ1aWxkICYmIGVsZWN0cm9uLWJ1aWxkZXIgLS13aW4gLS14NjQgLS1kaXIiCiAgfSwKICAiYnVpbGQiOiB7CiAgICAiYXBwSWQiOiAidG9wLnlleXV4aWFvLmJpbGlsaXRlIiwKICAgICJwcm9kdWN0TmFtZSI6ICLlk5Tlk6novbvnnIsiLAogICAgIndpbiI6IHsKICAgICAgInRhcmdldCI6IFsKICAgICAgICB7CiAgICAgICAgICAidGFyZ2V0IjogIm5zaXMiLAogICAgICAgICAgImFyY2giOiBbCiAgICAgICAgICAgICJ4NjQiCiAgICAgICAgICBdCiAgICAgICAgfQogICAgICBdCiAgICB9LAogICAgIm5zaXMiOiB7CiAgICAgICJvbmVDbGljayI6IGZhbHNlLAogICAgICAiYWxsb3dUb0NoYW5nZUluc3RhbGxhdGlvbkRpcmVjdG9yeSI6IHRydWUKICAgIH0sCiAgICAiZmlsZXMiOiBbCiAgICAgICJvdXQvKiovKiIsCiAgICAgICJwYWNrYWdlLmpzb24iCiAgICBdCiAgfSwKICAiZGV2RGVwZW5kZW5jaWVzIjogewogICAgIkB2aXRlanMvcGx1Z2luLXJlYWN0IjogIl40LjMuNCIsCiAgICAiZWxlY3Ryb24iOiAiXjM5LjIuMSIsCiAgICAiZWxlY3Ryb24tYnVpbGRlciI6ICJeMjYuMC4xMiIsCiAgICAiZWxlY3Ryb24tdml0ZSI6ICJeNC4wLjEiLAogICAgInR5cGVzY3JpcHQiOiAiXjUuNy4zIiwKICAgICJ2aXRlIjogIl42LjAuMTEiCiAgfSwKICAiZGVwZW5kZW5jaWVzIjogewogICAgImRhc2hqcyI6ICJeNC43LjQiLAogICAgInJlYWN0IjogIl4xOS4wLjAiLAogICAgInJlYWN0LWRvbSI6ICJeMTkuMC4wIgogIH0sCiAgInR5cGUiOiAibW9kdWxlIgp9
+{
+  "name": "bili-lite-windows",
+  "version": "0.1.0",
+  "description": "哔哩轻看 — 轻量流畅的 Windows 端哔哩哔哩客户端",
+  "main": "out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "build:win": "npm run build && electron-builder --win --x64",
+    "build:win:dir": "npm run build && electron-builder --win --x64 --dir"
+  },
+  "build": {
+    "appId": "top.yeyuxiao.bililite",
+    "productName": "哔哩轻看",
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    },
+    "files": [
+      "out/**/*",
+      "package.json"
+    ]
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^39.2.1",
+    "electron-builder": "^26.0.12",
+    "electron-vite": "^4.0.1",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.11"
+  },
+  "dependencies": {
+    "dashjs": "^4.7.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "type": "module"
+}
