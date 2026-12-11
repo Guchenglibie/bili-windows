@@ -1,1 +1,94 @@
-Ly8gQWxsIEJpbGliaWxpIGNhbGxzIGdvIHRocm91Z2ggdGhlIG1haW4gcHJvY2VzcyAocHJvcGVyIFJlZmVyZXIvVUEgaGVhZGVycykuCi8vIFJlbmRlcmVyIGZhbGxiYWNrOiBkaXJlY3QgZmV0Y2ggKHdvcmtzIGluIGRldiBicm93c2VyLCBtYXkgaGl0IENPUlMgaW4gcHJvZCkuCmNvbnN0IGNhbGwgPSBhc3luYyAodXJsKSA9PiB7CiAgaWYgKHR5cGVvZiB3aW5kb3cgIT09ICJ1bmRlZmluZWQiICYmIHdpbmRvdy5iaWxpKSB7CiAgICBjb25zdCByID0gYXdhaXQgd2luZG93LmJpbGkuZmV0Y2godXJsKQogICAgaWYgKCFyLm9rKSB0aHJvdyBuZXcgRXJyb3IoYEhUVFAgJHtyLnN0YXR1c31gKQogICAgcmV0dXJuIEpTT04ucGFyc2Uoci50ZXh0KQogIH0KICBjb25zdCByZXMgPSBhd2FpdCBmZXRjaCh1cmwsIHsgaGVhZGVyczogeyBSZWZlcmVyOiAnaHR0cHM6Ly93d3cuYmlsaWJpbGkuY29tJywgJ1VzZXItQWdlbnQnOiAnTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEzMS4wLjAuMCBTYWZhcmkvNTM3LjM2JyB9IH0pCiAgcmV0dXJuIHJlcy5qc29uKCkKfQpjb25zdCBmbXQgPSAobikgPT4gKG4gPj0gMTAwMDAgPyAobiAvIDEwMDAwKS50b0ZpeGVkKDEpICsgJ+S4hycgOiBTdHJpbmcobiA/PyAwKSkKCmV4cG9ydCBjb25zdCBhcGkgPSB7CiAgcG9wdWxhcjogKHBuID0gMSwgcHMgPSAyMCkgPT4KICAgIGNhbGwoYGh0dHBzOi8vYXBpLmJpbGliaWxpLmNvbS94L3dlYi1pbnRlcmZhY2UvcG9wdWxhcj9wbj0ke3BufSZwcz0ke3BzfWApLAogIC8vIGFwaS5iaWxpYmlsaS5jb20gc3VnZ2VzdCByZXR1cm5zIGFuIGFudGktYm90IEhUTUwgcGFnZTsgdXNlIHMuc2VhcmNoIGhvc3QgaW5zdGVhZC4KICBzdWdnZXN0OiAoa3cpID0+CiAgICBjYWxsKGBodHRwczovL3Muc2VhcmNoLmJpbGliaWxpLmNvbS9tYWluL3N1Z2dlc3Q/ZnVuYz1zdWdnZXN0JnN1Z2dlc3RfdHlwZT1hY2N1cmF0ZSZzdWJfdHlwZT10YWcmbWFpbl92ZXI9djEmdGVybT0ke2VuY29kZVVSSUNvbXBvbmVudChrdyl9YCksCiAgLy8gc2VhcmNoL3R5cGUgaXMgYW50aS1ib3QgYmxvY2tlZCBmcm9tIGRhdGFjZW50ZXIgSVBzOyBhbGwvdjIgd29ya3MuCiAgc2VhcmNoOiAoa3csIHBuID0gMSwgcHMgPSAyMCkgPT4KICAgIGNhbGwoYGh0dHBzOi8vYXBpLmJpbGliaWxpLmNvbS94L3dlYi1pbnRlcmZhY2Uvc2VhcmNoL2FsbC92Mj9rZXl3b3JkPSR7ZW5jb2RlVVJJQ29tcG9uZW50KGt3KX0mcGFnZT0ke3BufSZwYWdlc2l6ZT0ke3BzfWApLAogIHZpZXc6IChidmlkKSA9PiBjYWxsKGBodHRwczovL2FwaS5iaWxpYmlsaS5jb20veC93ZWItaW50ZXJmYWNlL3ZpZXc/YnZpZD0ke2J2aWR9YCksCiAgcGxheXVybDogKGJ2aWQsIGNpZCwgcW4gPSA4MCkgPT4KICAgIGNhbGwoYGh0dHBzOi8vYXBpLmJpbGliaWxpLmNvbS94L3BsYXllci9wbGF5dXJsP2J2aWQ9JHtidmlkfSZjaWQ9JHtjaWR9JnFuPSR7cW59JmZudmFsPTE2JmZvdXJrPTFgKSwKICBwbGF5dXJsTXA0OiAoYnZpZCwgY2lkLCBxbiA9IDgwKSA9PgogICAgY2FsbChgaHR0cHM6Ly9hcGkuYmlsaWJpbGkuY29tL3gvcGxheWVyL3BsYXl1cmw/YnZpZD0ke2J2aWR9JmNpZD0ke2NpZH0mcW49JHtxbn0mZm52YWw9MWApLAogIC8vIERhbm1ha3Ugc2VnbWVudCAocHJvdG9idWYpLiBNaW5pbWFsIHZhcmludCBkZWNvZGVyLCBubyBkZXBlbmRlbmN5LgogIGRhbm1ha3U6IGFzeW5jIChvaWQsIHNlZ21lbnQgPSAxKSA9PiB7CiAgICBjb25zdCB1cmwgPSBgaHR0cHM6Ly9hcGkuYmlsaWJpbGkuY29tL3gvdjIvZG0vd2ViL3NlZy5zbz90eXBlPTEmb2lkPSR7b2lkfSZzZWdtZW50X2luZGV4PSR7c2VnbWVudH1gCiAgICBsZXQgYnl0ZXMKICAgIGlmICh0eXBlb2Ygd2luZG93ICE9PSAidW5kZWZpbmVkIiAmJiB3aW5kb3cuYmlsaSkgewogICAgICBjb25zdCByID0gYXdhaXQgd2luZG93LmJpbGkuZmV0Y2hCaW5hcnkodXJsKQogICAgICBpZiAoIXIub2spIHJldHVybiBbXQogICAgICBieXRlcyA9IFVpbnQ4QXJyYXkuZnJvbShhdG9iKHIuYmFzZTY0KSwgKGMpID0+IGMuY2hhckNvZGVBdCgwKSkKICAgIH0gZWxzZSB7CiAgICAgIGNvbnN0IHJlcyA9IGF3YWl0IGZldGNoKHVybCwgeyBoZWFkZXJzOiB7IFJlZmVyZXI6ICdodHRwczovL3d3dy5iaWxpYmlsaS5jb20nLCAnVXNlci1BZ2VudCc6ICdNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTMxLjAuMC4wIFNhZmFyaS81MzcuMzYnIH0gfSkKICAgICAgYnl0ZXMgPSBuZXcgVWludDhBcnJheShhd2FpdCByZXMuYXJyYXlCdWZmZXIoKSkKICAgIH0KICAgIHJldHVybiBwYXJzZURtU2VnKGJ5dGVzKQogIH0KfQoKZnVuY3Rpb24gcmVhZFZhcmludChiLCBwKSB7CiAgbGV0IHYgPSAwLCBzaGlmdCA9IDAKICB3aGlsZSAocCA8IGIubGVuZ3RoKSB7CiAgICBjb25zdCBieXRlID0gYltwKytdCiAgICB2IHw9IChieXRlICYgMHg3ZikgPDwgc2hpZnQKICAgIGlmICghKGJ5dGUgJiAweDgwKSkgYnJlYWsKICAgIHNoaWZ0ICs9IDcKICB9CiAgcmV0dXJuIFt2LCBwXQp9CmZ1bmN0aW9uIHBhcnNlRG1TZWcoYikgewogIGNvbnN0IG91dCA9IFtdCiAgbGV0IHAgPSAwCiAgd2hpbGUgKHAgPCBiLmxlbmd0aCkgewogICAgY29uc3QgW3RhZywgcDFdID0gcmVhZFZhcmludChiLCBwKTsgcCA9IHAxCiAgICBjb25zdCBmaWVsZCA9IHRhZyA+PiAzLCB3aXJlID0gdGFnICYgNwogICAgaWYgKHdpcmUgPT09IDIpIHsKICAgICAgY29uc3QgW2xlbiwgcDJdID0gcmVhZFZhcmludChiLCBwKTsgcCA9IHAyCiAgICAgIGNvbnN0IGVuZCA9IHAgKyBsZW4KICAgICAgaWYgKGZpZWxkID09PSAxKSB7IGNvbnN0IGQgPSBwYXJzZUVsZW0oYi5zbGljZShwLCBlbmQpKTsgaWYgKGQuY29udGVudCkgb3V0LnB1c2goZCkgfQogICAgICBwID0gZW5kCiAgICB9IGVsc2UgaWYgKHdpcmUgPT09IDApIHsgY29uc3QgWywgcDJdID0gcmVhZFZhcmludChiLCBwKTsgcCA9IHAyIH0KICAgIGVsc2UgaWYgKHdpcmUgPT09IDUpIHAgKz0gNAogICAgZWxzZSBpZiAod2lyZSA9PT0gMSkgcCArPSA4CiAgICBlbHNlIGJyZWFrCiAgfQogIHJldHVybiBvdXQKfQpmdW5jdGlvbiBwYXJzZUVsZW0oYikgewogIGNvbnN0IGQgPSB7IHByb2dyZXNzOiAwLCBtb2RlOiAxLCBjb2xvcjogMHhmZmZmZmYsIGNvbnRlbnQ6ICcnIH0KICBsZXQgcCA9IDAKICB3aGlsZSAocCA8IGIubGVuZ3RoKSB7CiAgICBjb25zdCBbdGFnLCBwMV0gPSByZWFkVmFyaW50KGIsIHApOyBwID0gcDEKICAgIGNvbnN0IGZpZWxkID0gdGFnID4+IDMsIHdpcmUgPSB0YWcgJiA3CiAgICBpZiAod2lyZSA9PT0gMikgewogICAgICBjb25zdCBbbGVuLCBwMl0gPSByZWFkVmFyaW50KGIsIHApOyBwID0gcDIKICAgICAgY29uc3QgcyA9IG5ldyBUZXh0RGVjb2RlcigpLmRlY29kZShiLnNsaWNlKHAyLCBwMiArIGxlbikpCiAgICAgIGlmIChmaWVsZCA9PT0gNykgZC5jb250ZW50ID0gcwogICAgICBwID0gcDIgKyBsZW4KICAgIH0gZWxzZSBpZiAod2lyZSA9PT0gMCkgewogICAgICBjb25zdCBbdiwgcDJdID0gcmVhZFZhcmludChiLCBwKTsgcCA9IHAyCiAgICAgIGlmIChmaWVsZCA9PT0gMikgZC5wcm9ncmVzcyA9IHYKICAgICAgaWYgKGZpZWxkID09PSAzKSBkLm1vZGUgPSB2CiAgICAgIGlmIChmaWVsZCA9PT0gNSkgZC5jb2xvciA9IHYKICAgIH0gZWxzZSBpZiAod2lyZSA9PT0gNSkgcCArPSA0CiAgICBlbHNlIGlmICh3aXJlID09PSAxKSBwICs9IDgKICAgIGVsc2UgYnJlYWsKICB9CiAgcmV0dXJuIGQKfQpleHBvcnQgeyBmbXQgfQo=
+// All Bilibili calls go through the main process (proper Referer/UA headers).
+// Renderer fallback: direct fetch (works in dev browser, may hit CORS in prod).
+const call = async (url) => {
+  if (typeof window !== "undefined" && window.bili) {
+    const r = await window.bili.fetch(url)
+    if (!r.ok) throw new Error(`HTTP ${r.status}`)
+    return JSON.parse(r.text)
+  }
+  const res = await fetch(url, { headers: { Referer: 'https://www.bilibili.com', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36' } })
+  return res.json()
+}
+const fmt = (n) => (n >= 10000 ? (n / 10000).toFixed(1) + '万' : String(n ?? 0))
+
+export const api = {
+  popular: (pn = 1, ps = 20) =>
+    call(`https://api.bilibili.com/x/web-interface/popular?pn=${pn}&ps=${ps}`),
+  // api.bilibili.com suggest returns an anti-bot HTML page; use s.search host instead.
+  suggest: (kw) =>
+    call(`https://s.search.bilibili.com/main/suggest?func=suggest&suggest_type=accurate&sub_type=tag&main_ver=v1&term=${encodeURIComponent(kw)}`),
+  // search/type is anti-bot blocked from datacenter IPs; all/v2 works.
+  search: (kw, pn = 1, ps = 20) =>
+    call(`https://api.bilibili.com/x/web-interface/search/all/v2?keyword=${encodeURIComponent(kw)}&page=${pn}&pagesize=${ps}`),
+  view: (bvid) => call(`https://api.bilibili.com/x/web-interface/view?bvid=${bvid}`),
+  playurl: (bvid, cid, qn = 80) =>
+    call(`https://api.bilibili.com/x/player/playurl?bvid=${bvid}&cid=${cid}&qn=${qn}&fnval=16&fourk=1`),
+  playurlMp4: (bvid, cid, qn = 80) =>
+    call(`https://api.bilibili.com/x/player/playurl?bvid=${bvid}&cid=${cid}&qn=${qn}&fnval=1`),
+  // Danmaku segment (protobuf). Minimal varint decoder, no dependency.
+  danmaku: async (oid, segment = 1) => {
+    const url = `https://api.bilibili.com/x/v2/dm/web/seg.so?type=1&oid=${oid}&segment_index=${segment}`
+    let bytes
+    if (typeof window !== "undefined" && window.bili) {
+      const r = await window.bili.fetchBinary(url)
+      if (!r.ok) return []
+      bytes = Uint8Array.from(atob(r.base64), (c) => c.charCodeAt(0))
+    } else {
+      const res = await fetch(url, { headers: { Referer: 'https://www.bilibili.com', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36' } })
+      bytes = new Uint8Array(await res.arrayBuffer())
+    }
+    return parseDmSeg(bytes)
+  }
+}
+
+function readVarint(b, p) {
+  let v = 0, shift = 0
+  while (p < b.length) {
+    const byte = b[p++]
+    v |= (byte & 0x7f) << shift
+    if (!(byte & 0x80)) break
+    shift += 7
+  }
+  return [v, p]
+}
+function parseDmSeg(b) {
+  const out = []
+  let p = 0
+  while (p < b.length) {
+    const [tag, p1] = readVarint(b, p); p = p1
+    const field = tag >> 3, wire = tag & 7
+    if (wire === 2) {
+      const [len, p2] = readVarint(b, p); p = p2
+      const end = p + len
+      if (field === 1) { const d = parseElem(b.slice(p, end)); if (d.content) out.push(d) }
+      p = end
+    } else if (wire === 0) { const [, p2] = readVarint(b, p); p = p2 }
+    else if (wire === 5) p += 4
+    else if (wire === 1) p += 8
+    else break
+  }
+  return out
+}
+function parseElem(b) {
+  const d = { progress: 0, mode: 1, color: 0xffffff, content: '' }
+  let p = 0
+  while (p < b.length) {
+    const [tag, p1] = readVarint(b, p); p = p1
+    const field = tag >> 3, wire = tag & 7
+    if (wire === 2) {
+      const [len, p2] = readVarint(b, p); p = p2
+      const s = new TextDecoder().decode(b.slice(p2, p2 + len))
+      if (field === 7) d.content = s
+      p = p2 + len
+    } else if (wire === 0) {
+      const [v, p2] = readVarint(b, p); p = p2
+      if (field === 2) d.progress = v
+      if (field === 3) d.mode = v
+      if (field === 5) d.color = v
+    } else if (wire === 5) p += 4
+    else if (wire === 1) p += 8
+    else break
+  }
+  return d
+}
+export { fmt }
