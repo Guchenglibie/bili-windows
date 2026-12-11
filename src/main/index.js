@@ -40,7 +40,7 @@ function createWindow() {
     title: '哔哩轻看',
     backgroundColor: '#f5f7fa',
     webPreferences: {
-      preload: join(__dirname, '../preload/index.js'),
+      preload: join(__dirname, '../preload/index.mjs'),
       contextIsolation: true,
       nodeIntegration: false,
       sandbox: false
