@@ -7,7 +7,7 @@
     "dev": "electron-vite dev",
     "build": "electron-vite build",
     "preview": "electron-vite preview",
-    "build:win": "npm run build && electron-builder --win --x64",
+    "build:win": "npm run build && electron-builder --win --x64 --publish never",
     "build:win:dir": "npm run build && electron-builder --win --x64 --dir"
   },
   "build": {
