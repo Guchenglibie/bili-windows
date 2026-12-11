@@ -1,1 +1,7 @@
-aW1wb3J0IHsgZGVmaW5lQ29uZmlnLCBleHRlcm5hbGl6ZURlcHNQbHVnaW4gfSBmcm9tICdlbGVjdHJvbi12aXRlJwppbXBvcnQgcmVhY3QgZnJvbSAnQHZpdGVqcy9wbHVnaW4tcmVhY3QnCmV4cG9ydCBkZWZhdWx0IGRlZmluZUNvbmZpZyh7CiAgbWFpbjogeyBwbHVnaW5zOiBbZXh0ZXJuYWxpemVEZXBzUGx1Z2luKCldIH0sCiAgcHJlbG9hZDogeyBwbHVnaW5zOiBbZXh0ZXJuYWxpemVEZXBzUGx1Z2luKCldIH0sCiAgcmVuZGVyZXI6IHsgcGx1Z2luczogW3JlYWN0KCldIH0KfSkK
+import { defineConfig, externalizeDepsPlugin } from 'electron-vite'
+import react from '@vitejs/plugin-react'
+export default defineConfig({
+  main: { plugins: [externalizeDepsPlugin()] },
+  preload: { plugins: [externalizeDepsPlugin()] },
+  renderer: { plugins: [react()] }
+})
