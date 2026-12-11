@@ -1,1 +1,6 @@
-bm9kZV9tb2R1bGVzLwpvdXQvCmRpc3QvCnJlbGVhc2UvCioubG9nCi5EU19TdG9yZQo=
+node_modules/
+out/
+dist/
+release/
+*.log
+.DS_Store
