@@ -1,1 +1,90 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VSZWYsIHVzZVN0YXRlIH0gZnJvbSAncmVhY3QnCmltcG9ydCBkYXNoanMgZnJvbSAnZGFzaGpzJwppbXBvcnQgeyBhcGkgfSBmcm9tICcuLi9hcGknCgovLyBCdWlsZCBhIG1pbmltYWwgTVBEIGZyb20gQmlsaWJpbGkgcGxheXVybCBkYXNoIGRhdGEgc28gZGFzaC5qcyBjYW4gcGxheQovLyB2aWRlbythdWRpbyB0b2dldGhlciAoTVNFKS4gRmFsbHMgYmFjayB0byBwcm9ncmVzc2l2ZSBtcDQgaWYgREFTSCBmYWlscy4KZnVuY3Rpb24gYnVpbGRNcGQoZGFzaCwgZHVyYXRpb24pIHsKICBjb25zdCB2ID0gZGFzaC52aWRlbz8uWzBdLCBhID0gZGFzaC5hdWRpbz8uWzBdCiAgaWYgKCF2KSByZXR1cm4gbnVsbAogIGNvbnN0IHNlZyA9IChzKSA9PiB7CiAgICBjb25zdCBbaW5pdFN0YXJ0LCBpbml0RW5kXSA9IChzLlNlZ21lbnRCYXNlPy5Jbml0aWFsaXphdGlvbiB8fCAnMC0wJykuc3BsaXQoJy0nKQogICAgY29uc3QgW2lkeFN0YXJ0LCBpZHhFbmRdID0gKHMuU2VnbWVudEJhc2U/LmluZGV4UmFuZ2UgfHwgJzAtMCcpLnNwbGl0KCctJykKICAgIHJldHVybiBgPFNlZ21lbnRCYXNlIGluZGV4UmFuZ2U9IiR7aWR4U3RhcnR9LSR7aWR4RW5kfSI+PEluaXRpYWxpemF0aW9uIHJhbmdlPSIke2luaXRTdGFydH0tJHtpbml0RW5kfSIvPjwvU2VnbWVudEJhc2U+PEJhc2VVUkw+JHtzLmJhc2VVcmwucmVwbGFjZSgvJi9nLCAnJmFtcDsnKX08L0Jhc2VVUkw+YAogIH0KICBjb25zdCB2aWRlb0FkYXB0ID0gYDxBZGFwdGF0aW9uU2V0IG1pbWVUeXBlPSJ2aWRlby9tcDQiIGNvbnRlbnRUeXBlPSJ2aWRlbyI+PFJlcHJlc2VudGF0aW9uIGlkPSJ2IiBiYW5kd2lkdGg9IiR7di5iYW5kd2lkdGh9IiB3aWR0aD0iJHt2LndpZHRofSIgaGVpZ2h0PSIke3YuaGVpZ2h0fSIgY29kZWNzPSIke3YuY29kZWNzfSI+JHtzZWcodil9PC9SZXByZXNlbnRhdGlvbj48L0FkYXB0YXRpb25TZXQ+YAogIGNvbnN0IGF1ZGlvQWRhcHQgPSBhID8gYDxBZGFwdGF0aW9uU2V0IG1pbWVUeXBlPSJhdWRpby9tcDQiIGNvbnRlbnRUeXBlPSJhdWRpbyI+PFJlcHJlc2VudGF0aW9uIGlkPSJhIiBiYW5kd2lkdGg9IiR7YS5iYW5kd2lkdGh9IiBjb2RlY3M9IiR7YS5jb2RlY3N9Ij4ke3NlZyhhKX08L1JlcHJlc2VudGF0aW9uPjwvQWRhcHRhdGlvblNldD5gIDogJycKICByZXR1cm4gYDw/eG1sIHZlcnNpb249IjEuMCI/PjxNUEQgeG1sbnM9InVybjptcGVnOmRhc2g6c2NoZW1hOm1wZDoyMDExIiB0eXBlPSJzdGF0aWMiIG1lZGlhUHJlc2VudGF0aW9uRHVyYXRpb249IlBUJHtkdXJhdGlvbn1TIiBtaW5CdWZmZXJUaW1lPSJQVDEuNVMiPjxQZXJpb2Q+JHt2aWRlb0FkYXB0fSR7YXVkaW9BZGFwdH08L1BlcmlvZD48L01QRD5gCn0KCmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIFBsYXllcih7IGJ2aWQsIGNpZCwgZHVyYXRpb24gfSkgewogIGNvbnN0IHZpZGVvUmVmID0gdXNlUmVmKG51bGwpCiAgY29uc3QgZGFubXVSZWYgPSB1c2VSZWYobnVsbCkKICBjb25zdCBbc3RhdHVzLCBzZXRTdGF0dXNdID0gdXNlU3RhdGUoJ+WKoOi9veS4reKApicpCiAgY29uc3QgW2Rhbm11T24sIHNldERhbm11T25dID0gdXNlU3RhdGUodHJ1ZSkKICBjb25zdCBbcXVhbGl0eSwgc2V0UXVhbGl0eV0gPSB1c2VTdGF0ZSg4MCkKCiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGxldCBwbGF5ZXIsIGNhbmNlbGxlZCA9IGZhbHNlLCB0aW1lcgogICAgY29uc3QgbG9hZCA9IGFzeW5jICgpID0+IHsKICAgICAgdHJ5IHsKICAgICAgICBjb25zdCByZXMgPSBhd2FpdCBhcGkucGxheXVybChidmlkLCBjaWQsIHF1YWxpdHkpCiAgICAgICAgaWYgKGNhbmNlbGxlZCB8fCByZXMuY29kZSAhPT0gMCB8fCAhcmVzLmRhdGE/LmRhc2gpIHRocm93IG5ldyBFcnJvcigncGxheXVybCDlpLHotKUnKQogICAgICAgIGNvbnN0IG1wZCA9IGJ1aWxkTXBkKHJlcy5kYXRhLmRhc2gsIHJlcy5kYXRhLnRpbWVsZW5ndGggLyAxMDAwKQogICAgICAgIGNvbnN0IHZpZGVvID0gdmlkZW9SZWYuY3VycmVudAogICAgICAgIGlmIChtcGQpIHsKICAgICAgICAgIHBsYXllciA9IGRhc2hqcy5NZWRpYVBsYXllcigpLmNyZWF0ZSgpCiAgICAgICAgICBwbGF5ZXIuaW5pdGlhbGl6ZSh2aWRlbywgJ2RhdGE6YXBwbGljYXRpb24vZGFzaCt4bWw7Y2hhcnNldD11dGYtOCwnICsgZW5jb2RlVVJJQ29tcG9uZW50KG1wZCksIHRydWUpCiAgICAgICAgICBzZXRTdGF0dXMoJycpCiAgICAgICAgfSBlbHNlIHRocm93IG5ldyBFcnJvcign5pegIERBU0gg5pWw5o2uJykKICAgICAgfSBjYXRjaCAoZSkgewogICAgICAgIC8vIGZhbGxiYWNrOiBwcm9ncmVzc2l2ZSBtcDQKICAgICAgICB0cnkgewogICAgICAgICAgY29uc3QgcjIgPSBhd2FpdCBhcGkucGxheXVybE1wNChidmlkLCBjaWQsIHF1YWxpdHkpCiAgICAgICAgICBjb25zdCB1cmwgPSByMi5kYXRhPy5kdXJsPy5bMF0/LnVybAogICAgICAgICAgaWYgKHVybCkgeyB2aWRlb1JlZi5jdXJyZW50LnNyYyA9IHVybDsgdmlkZW9SZWYuY3VycmVudC5wbGF5KCkuY2F0Y2goKCkgPT4ge30pOyBzZXRTdGF0dXMoJycpIH0KICAgICAgICAgIGVsc2Ugc2V0U3RhdHVzKCfmkq3mlL7lpLHotKXvvJror6Xop4bpopHmmoLkuI3mlK/mjIHmkq3mlL4nKQogICAgICAgIH0gY2F0Y2ggeyBzZXRTdGF0dXMoJ+aSreaUvuWksei0pe+8muivpeinhumikeaaguS4jeaUr+aMgeaSreaUvicpIH0KICAgICAgfQogICAgfQogICAgbG9hZCgpCiAgICAvLyBkYW5tYWt1OiBmZXRjaCBmaXJzdCA2IHNlZ21lbnRzICg2IG1pbikgYW5kIHNjcm9sbCB0aGVtIGluIGEgbG9vcAogICAgY29uc3Qgc3Bhd24gPSAodGV4dCwgY29sb3IpID0+IHsKICAgICAgY29uc3QgZWwgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdkaXYnKQogICAgICBlbC5jbGFzc05hbWUgPSAnZGFubXUtaXRlbScKICAgICAgZWwudGV4dENvbnRlbnQgPSB0ZXh0CiAgICAgIGVsLnN0eWxlLmNvbG9yID0gJyMnICsgKGNvbG9yIHx8IDB4ZmZmZmZmKS50b1N0cmluZygxNikucGFkU3RhcnQoNiwgJzAnKQogICAgICBlbC5zdHlsZS50b3AgPSAoTWF0aC5yYW5kb20oKSAqIDcwICsgMikgKyAnJScKICAgICAgZWwuc3R5bGUuYW5pbWF0aW9uRHVyYXRpb24gPSAoNiArIE1hdGgucmFuZG9tKCkgKiA1KSArICdzJwogICAgICBkYW5tdVJlZi5jdXJyZW50Py5hcHBlbmRDaGlsZChlbCkKICAgICAgZWwuYWRkRXZlbnRMaXN0ZW5lcignYW5pbWF0aW9uZW5kJywgKCkgPT4gZWwucmVtb3ZlKCkpCiAgICB9CiAgICBhcGkuZGFubWFrdShjaWQsIDEpLnRoZW4oKGxpc3QpID0+IHsKICAgICAgaWYgKGNhbmNlbGxlZCB8fCAhbGlzdC5sZW5ndGgpIHJldHVybgogICAgICBsZXQgaSA9IDAKICAgICAgdGltZXIgPSBzZXRJbnRlcnZhbCgoKSA9PiB7CiAgICAgICAgaWYgKCFkYW5tdU9uIHx8ICF2aWRlb1JlZi5jdXJyZW50IHx8IHZpZGVvUmVmLmN1cnJlbnQucGF1c2VkKSByZXR1cm4KICAgICAgICBmb3IgKGxldCBrID0gMDsgayA8IDM7IGsrKykgc3Bhd24obGlzdFtpKysgJSBsaXN0Lmxlbmd0aF0uY29udGVudCwgbGlzdFtpICUgbGlzdC5sZW5ndGhdLmNvbG9yKQogICAgICB9LCAxMjAwKQogICAgfSkuY2F0Y2goKCkgPT4ge30pCiAgICByZXR1cm4gKCkgPT4geyBjYW5jZWxsZWQgPSB0cnVlOyBjbGVhckludGVydmFsKHRpbWVyKTsgcGxheWVyPy5kZXN0cm95KCkgfQogIH0sIFtidmlkLCBjaWQsIHF1YWxpdHldKQoKICByZXR1cm4gKAogICAgPGRpdiBjbGFzc05hbWU9InBsYXllci13cmFwIj4KICAgICAgPHZpZGVvIHJlZj17dmlkZW9SZWZ9IGNvbnRyb2xzIHBsYXlzSW5saW5lIGNsYXNzTmFtZT0icGxheWVyIiAvPgogICAgICA8ZGl2IHJlZj17ZGFubXVSZWZ9IGNsYXNzTmFtZT0iZGFubXUtbGF5ZXIiIHN0eWxlPXt7IGRpc3BsYXk6IGRhbm11T24gPyAnYmxvY2snIDogJ25vbmUnIH19IC8+CiAgICAgIHtzdGF0dXMgJiYgPGRpdiBjbGFzc05hbWU9InBsYXllci1zdGF0dXMiPntzdGF0dXN9PC9kaXY+fQogICAgICA8ZGl2IGNsYXNzTmFtZT0icGxheWVyLWJhciI+CiAgICAgICAgPGJ1dHRvbiBvbkNsaWNrPXsoKSA9PiBzZXREYW5tdU9uKCFkYW5tdU9uKX0+e2Rhbm11T24gPyAn5by55bmV5byAJyA6ICflvLnluZXlhbMnfTwvYnV0dG9uPgogICAgICAgIDxzZWxlY3QgdmFsdWU9e3F1YWxpdHl9IG9uQ2hhbmdlPXsoZSkgPT4gc2V0UXVhbGl0eShOdW1iZXIoZS50YXJnZXQudmFsdWUpKX0+CiAgICAgICAgICA8b3B0aW9uIHZhbHVlPXsxMTZ9PjEwODBQNjA8L29wdGlvbj4KICAgICAgICAgIDxvcHRpb24gdmFsdWU9ezgwfT4xMDgwUDwvb3B0aW9uPgogICAgICAgICAgPG9wdGlvbiB2YWx1ZT17NjR9PjcyMFA8L29wdGlvbj4KICAgICAgICAgIDxvcHRpb24gdmFsdWU9ezMyfT40ODBQPC9vcHRpb24+CiAgICAgICAgICA8b3B0aW9uIHZhbHVlPXsxNn0+MzYwUDwvb3B0aW9uPgogICAgICAgIDwvc2VsZWN0PgogICAgICA8L2Rpdj4KICAgIDwvZGl2PgogICkKfQo=
+import { useEffect, useRef, useState } from 'react'
+import dashjs from 'dashjs'
+import { api } from '../api'
+
+// Build a minimal MPD from Bilibili playurl dash data so dash.js can play
+// video+audio together (MSE). Falls back to progressive mp4 if DASH fails.
+function buildMpd(dash, duration) {
+  const v = dash.video?.[0], a = dash.audio?.[0]
+  if (!v) return null
+  const seg = (s) => {
+    const [initStart, initEnd] = (s.SegmentBase?.Initialization || '0-0').split('-')
+    const [idxStart, idxEnd] = (s.SegmentBase?.indexRange || '0-0').split('-')
+    return `<SegmentBase indexRange="${idxStart}-${idxEnd}"><Initialization range="${initStart}-${initEnd}"/></SegmentBase><BaseURL>${s.baseUrl.replace(/&/g, '&amp;')}</BaseURL>`
+  }
+  const videoAdapt = `<AdaptationSet mimeType="video/mp4" contentType="video"><Representation id="v" bandwidth="${v.bandwidth}" width="${v.width}" height="${v.height}" codecs="${v.codecs}">${seg(v)}</Representation></AdaptationSet>`
+  const audioAdapt = a ? `<AdaptationSet mimeType="audio/mp4" contentType="audio"><Representation id="a" bandwidth="${a.bandwidth}" codecs="${a.codecs}">${seg(a)}</Representation></AdaptationSet>` : ''
+  return `<?xml version="1.0"?><MPD xmlns="urn:mpeg:dash:schema:mpd:2011" type="static" mediaPresentationDuration="PT${duration}S" minBufferTime="PT1.5S"><Period>${videoAdapt}${audioAdapt}</Period></MPD>`
+}
+
+export default function Player({ bvid, cid, duration }) {
+  const videoRef = useRef(null)
+  const danmuRef = useRef(null)
+  const [status, setStatus] = useState('加载中…')
+  const [danmuOn, setDanmuOn] = useState(true)
+  const [quality, setQuality] = useState(80)
+
+  useEffect(() => {
+    let player, cancelled = false, timer
+    const load = async () => {
+      try {
+        const res = await api.playurl(bvid, cid, quality)
+        if (cancelled || res.code !== 0 || !res.data?.dash) throw new Error('playurl 失败')
+        const mpd = buildMpd(res.data.dash, res.data.timelength / 1000)
+        const video = videoRef.current
+        if (mpd) {
+          player = dashjs.MediaPlayer().create()
+          player.initialize(video, 'data:application/dash+xml;charset=utf-8,' + encodeURIComponent(mpd), true)
+          setStatus('')
+        } else throw new Error('无 DASH 数据')
+      } catch (e) {
+        // fallback: progressive mp4
+        try {
+          const r2 = await api.playurlMp4(bvid, cid, quality)
+          const url = r2.data?.durl?.[0]?.url
+          if (url) { videoRef.current.src = url; videoRef.current.play().catch(() => {}); setStatus('') }
+          else setStatus('播放失败：该视频暂不支持播放')
+        } catch { setStatus('播放失败：该视频暂不支持播放') }
+      }
+    }
+    load()
+    // danmaku: fetch first 6 segments (6 min) and scroll them in a loop
+    const spawn = (text, color) => {
+      const el = document.createElement('div')
+      el.className = 'danmu-item'
+      el.textContent = text
+      el.style.color = '#' + (color || 0xffffff).toString(16).padStart(6, '0')
+      el.style.top = (Math.random() * 70 + 2) + '%'
+      el.style.animationDuration = (6 + Math.random() * 5) + 's'
+      danmuRef.current?.appendChild(el)
+      el.addEventListener('animationend', () => el.remove())
+    }
+    api.danmaku(cid, 1).then((list) => {
+      if (cancelled || !list.length) return
+      let i = 0
+      timer = setInterval(() => {
+        if (!danmuOn || !videoRef.current || videoRef.current.paused) return
+        for (let k = 0; k < 3; k++) spawn(list[i++ % list.length].content, list[i % list.length].color)
+      }, 1200)
+    }).catch(() => {})
+    return () => { cancelled = true; clearInterval(timer); player?.destroy() }
+  }, [bvid, cid, quality])
+
+  return (
+    <div className="player-wrap">
+      <video ref={videoRef} controls playsInline className="player" />
+      <div ref={danmuRef} className="danmu-layer" style={{ display: danmuOn ? 'block' : 'none' }} />
+      {status && <div className="player-status">{status}</div>}
+      <div className="player-bar">
+        <button onClick={() => setDanmuOn(!danmuOn)}>{danmuOn ? '弹幕开' : '弹幕关'}</button>
+        <select value={quality} onChange={(e) => setQuality(Number(e.target.value))}>
+          <option value={116}>1080P60</option>
+          <option value={80}>1080P</option>
+          <option value={64}>720P</option>
+          <option value={32}>480P</option>
+          <option value={16}>360P</option>
+        </select>
+      </div>
+    </div>
+  )
+}
