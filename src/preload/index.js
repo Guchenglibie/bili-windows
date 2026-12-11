@@ -1,1 +1,5 @@
-aW1wb3J0IHsgY29udGV4dEJyaWRnZSwgaXBjUmVuZGVyZXIgfSBmcm9tICdlbGVjdHJvbicKY29udGV4dEJyaWRnZS5leHBvc2VJbk1haW5Xb3JsZCgnYmlsaScsIHsKICBmZXRjaDogKHVybCkgPT4gaXBjUmVuZGVyZXIuaW52b2tlKCdiaWxpLWZldGNoJywgdXJsKSwKICBmZXRjaEJpbmFyeTogKHVybCkgPT4gaXBjUmVuZGVyZXIuaW52b2tlKCdiaWxpLWZldGNoLWJpbmFyeScsIHVybCkKfSkK
+import { contextBridge, ipcRenderer } from 'electron'
+contextBridge.exposeInMainWorld('bili', {
+  fetch: (url) => ipcRenderer.invoke('bili-fetch', url),
+  fetchBinary: (url) => ipcRenderer.invoke('bili-fetch-binary', url)
+})
